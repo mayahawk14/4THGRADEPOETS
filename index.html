@@ -9,7 +9,7 @@
 </head>
 <body>
 <tw-story><noscript><tw-noscript>JavaScript needs to be enabled to play 4THGRADEPOETS.</tw-noscript></noscript></tw-story>
-<tw-storydata name="4THGRADEPOETS" startnode="1" creator="Twine" creator-version="2.11.1" format="Harlowe" format-version="3.3.9" ifid="E1FC3369-5AD3-4919-8D30-AB594816F818" options="" tags="" zoom="1" hidden><style role="stylesheet" id="twine-user-stylesheet" type="text/twine-css">@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..400;1,100..900&display=swap');
+<tw-storydata name="4THGRADEPOETS" startnode="5" creator="Twine" creator-version="2.12.1" format="Harlowe" format-version="3.3.9" ifid="E1FC3369-5AD3-4919-8D30-AB594816F818" options="" tags="" zoom="1" hidden><style role="stylesheet" id="twine-user-stylesheet" type="text/twine-css">@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..400;1,100..900&display=swap');
 @import url("https://fonts.googleapis.com/css2?family=Noto+Sans:ital@0;1&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap")
   
 html {
@@ -21,7 +21,7 @@ body {
   background-size: 100%;
 
   display: flex;
-  align-items: center;
+  align-items: right;
   overflow: hidden;
   margin: 0 auto;
   cursor: default;
@@ -41,7 +41,7 @@ body {
   background: #303030;
   width: 640px;
   height: 102px;
-  
+
 }
 @-webkit-keyframes glow {
   from {
@@ -86,8 +86,10 @@ p.menutitle {
 .essay {
   width: 500px;
   height: auto;
+  text-align: right;
   
 }
+
 
 tw-link {
   color: #fff;
@@ -108,14 +110,15 @@ tw-link:hover {
 #passages {
     overflow-y: auto;
     max-height: 80vh; /* Adjust height as needed */
+  	text-align: right;
 }
 
 tw-story {
   font-family: 'OpenAI Sans', sans-serif;
   background-color: #212121;
   padding-left: 5%; 
-  padding-right: 5%; }
- 
+  padding-right: 5%;
+  text-align: left; 
 }
 
 #essay.tw-story {
@@ -158,27 +161,13 @@ $(document).on(':passagerender.page-click', function () {
 			}
 		})
 	}
-});</script><tw-tag name="chatbox" color="orange"></tw-tag><tw-tag name="passages" color="green"></tw-tag><tw-tag name="paper" color="green"></tw-tag><tw-passagedata pid="1" name="Intro" tags="page-click" position="225,300" size="200,200">=&gt;&lt;=
-&lt;p class=&quot;menutitle&quot;&gt; &lt;img src=&quot;https://img.icons8.com/androidL/512/FFFFFF/chatgpt.png&quot;&gt;ChatGPT EDU&lt;/p&gt; 
-=&gt;&lt;=
-###What can we help you with today? 
-=&gt;&lt;=
-(border: &quot;solid&quot;) + (bg: #303030) + (textcolor: #9b9b9b) + (corner-radius: 28) + (border-color: #303030) + (align: &quot;&lt;==&quot;) |text&gt;[(link: &quot;{Ask me anything!&amp;emsp;&amp;emsp;&amp;emsp;&amp;emsp;&amp;emsp;&amp;emsp;&amp;emsp;&amp;emsp;&amp;emsp;&amp;emsp;&amp;emsp;&amp;emsp;&amp;emsp;&amp;emsp;&amp;emsp;&amp;emsp;&amp;emsp;&amp;emsp;&amp;emsp;&amp;emsp;}&quot;) + (replace: ?text)[(char-style: via (t8n-delay:pos*90)+(t8n:&#39;instant&#39;))[Grade the papers of a classroom of 4th grade students.]]
-]
-(set: $Sophie to 0, $Wyatt to 0, $Andrew to 0, $June to 0, $Freddie to 0, $James to 0, $Angela to 0, $Harper to 0)
+});</script><tw-tag name="chatbox" color="orange"></tw-tag><tw-tag name="passages" color="green"></tw-tag><tw-tag name="paper" color="green"></tw-tag><tw-passagedata pid="1" name="Andrew Jones" tags="" position="675,200" size="100,100">Andrew&#39;s Essay
 
-(more:)[(click-goto: ?page, &quot;Grading Hub&quot;)]
+(click-goto: ?page, &quot;Grading Hub&quot;)</tw-passagedata><tw-passagedata pid="2" name="Angela Jones" tags="" position="675,600" size="100,100">Angela&#39;s Essay
 
-&lt;!--
-(click: ?page)[==
-This text won&#39;t appear until the page is clicked once.
-(click: ?page)[==
-(char-style: via (t8n-delay:pos*90)+(t8n:&#39;instant&#39;))[A pleasure to make your acquaintance.][hello]
-This text won&#39;t appear until the page is clicked twice.
-(click: ?page)[==
-This text won&#39;t appear until the page is clicked three times.
---&gt;
-</tw-passagedata><tw-passagedata pid="2" name="Grading Hub" tags="chatbox passages" position="500,350" size="100,100">=&gt;&lt;=
+(click-goto: ?page, &quot;Grading Hub&quot;)</tw-passagedata><tw-passagedata pid="3" name="Freddie Stanton" tags="" position="675,400" size="100,100">Freddie&#39;s Essay
+
+(click-goto: ?page, &quot;Grading Hub&quot;)</tw-passagedata><tw-passagedata pid="4" name="Grading Hub" tags="chatbox passages" position="500,350" size="100,100">=&gt;&lt;=
 #Grading Hub
 =&gt;&lt;=
 &lt;div class=&quot;classNamelinks&quot;&gt;
@@ -197,45 +186,71 @@ This text won&#39;t appear until the page is clicked three times.
 (link:&quot;Angela Jones &amp;emsp;&amp;emsp;&amp;emsp;&amp;emsp;&amp;emsp;&amp;emsp;&amp;emsp;&amp;emsp;&amp;nbsp;&amp;emsp; Grade: &quot; + (str: $Angela) + &quot;%&quot;)[(go-to:&quot;Angela Jones&quot;)]
 ---
 (link:&quot;Harper Price &amp;emsp;&amp;emsp;&amp;emsp;&amp;emsp;&amp;emsp;&amp;emsp;&amp;emsp;&amp;emsp;&amp;nbsp;&amp;emsp; Grade: &quot; + (str: $Harper) +&quot;%&quot;)[(go-to:&quot;Harper Price&quot;)]
-&lt;/div&gt;</tw-passagedata><tw-passagedata pid="3" name="Sophie Johnson" tags="paper" position="675,0" size="100,100">Sophie&#39;s Essay
+&lt;/div&gt;</tw-passagedata><tw-passagedata pid="5" name="Intro" tags="page-click" position="225,300" size="200,200">=&gt;&lt;=
+&lt;p class=&quot;menutitle&quot;&gt; &lt;img src=&quot;https://img.icons8.com/androidL/512/FFFFFF/chatgpt.png&quot;&gt;ChatGPT EDU&lt;/p&gt; 
+=&gt;&lt;=
+###What can we help you with today? 
+=&gt;&lt;=
+(border: &quot;solid&quot;) + (bg: #303030) + (textcolor: #9b9b9b) + (corner-radius: 28) + (border-color: #303030) + (align: &quot;&lt;==&quot;) |text&gt;[(link: &quot;{Ask me anything!&amp;emsp;&amp;emsp;&amp;emsp;&amp;emsp;&amp;emsp;&amp;emsp;&amp;emsp;&amp;emsp;&amp;emsp;&amp;emsp;&amp;emsp;&amp;emsp;&amp;emsp;&amp;emsp;&amp;emsp;&amp;emsp;&amp;emsp;&amp;emsp;&amp;emsp;&amp;emsp;}&quot;) + (replace: ?text)[(char-style: via (t8n-delay:pos*90)+(t8n:&#39;instant&#39;))[Grade the papers of a classroom of 4th grade students.]]
+]
+(set: $Sophie to 0, $Wyatt to 0, $Andrew to 0, $June to 0, $Freddie to 0, $James to 0, $Angela to 0, $Harper to 0)
+
+(more:)[(click-goto: ?page, &quot;Grading Hub&quot;)]
+
+&lt;!--
+(click: ?page)[==
+This text won&#39;t appear until the page is clicked once.
+(click: ?page)[==
+(char-style: via (t8n-delay:pos*90)+(t8n:&#39;instant&#39;))[A pleasure to make your acquaintance.][hello]
+This text won&#39;t appear until the page is clicked twice.
+(click: ?page)[==
+This text won&#39;t appear until the page is clicked three times.
+--&gt;</tw-passagedata><tw-passagedata pid="6" name="James Wallace" tags="" position="675,500" size="100,100">James&#39; Essay
+
+(click-goto: ?page, &quot;Grading Hub&quot;)</tw-passagedata><tw-passagedata pid="7" name="June Hawkins" tags="" position="675,300" size="100,100">June&#39;s Essay
+
+(click-goto: ?page, &quot;Grading Hub&quot;)</tw-passagedata><tw-passagedata pid="8" name="Sophie Johnson" tags="paper" position="675,0" size="100,100">Sophie&#39;s Essay
+
+&lt;=
 
 =&gt;&lt;=
+&lt;!--
+&lt;img src=&quot;https://mayasportfolio.nekoweb.org/media/sophie1.png&quot; style=&quot;align-content: center; width: 100%; height: auto;&quot; alt=&quot;Description of image&quot;&gt; --&gt;
+
+[&lt;img src=&quot;https://mayasportfolio.nekoweb.org/media/sophie1.png&quot; style=&quot;align-content: center; width: 100%; height: auto;&quot;&gt; ]&lt;scene1|
+
+(click: ?page)[ 
+(replace:?scene1)[ &lt;img src=&quot;https://mayasportfolio.nekoweb.org/media/sophie2.png&quot; style=&quot;align-content: center; width: 100%; height: auto;&quot;&gt; ] ]
+
+(click: ?page)[ 
+(replace:?scene1)[ &lt;img src=&quot;https://mayasportfolio.nekoweb.org/media/sophie3.png&quot; style=&quot;align-content: center; width: 100%; height: auto;&quot;&gt; ] ]
+
+&lt;!--
 (click: ?page)[==
-(char-style: via (t8n:&#39;fade&#39;))[Whenever I try to make a snowman it always gets destroyed. I don't know why? My dad says "make a snowball  then put more snow on it". I put more snow on it but it doesn't work.]
+(char-style: via (t8n:&#39;fade&#39;))[Whenever I try to make a snowman it always gets destroyed. I don&#39;t know why? My dad says &quot;make a snowball  then put more snow on it&quot;. I put more snow on it but it doesn&#39;t work.]
 
 (click: ?page)[==
-(char-style: via (t8n:&#39;fade&#39;))[Once he made one in front of me but I didnt under stand. I was soooo confusing for me. And each day In the winder I beg my dad to go out to play with the snow I get better. And I tryed and I tryed until one time I gatherd up the snow and made it round and I had made a snowman!]
+(char-style: via (t8n:&#39;fade&#39;))[A pleasure to make your acquaintance.]
 
 (click: ?page)[==
-(char-style: via (t8n:&#39;fade&#39;))[I was soooo surprised that i had made a snowman! And then i just got a couple of sticks and I put them on and I screamed to my dad and said "I MADE A SNOWMAN!" because he wasnt watching me and he huged me. I think problems are like snow balls. They are hard to fix, but once when you figure it out it makes you happier than ever.]
-
+(char-style: via (t8n:&#39;fade&#39;))[A pleasure to make your acquaintance.]
+--&gt;
 
 (click: ?page)[==
-	(border: &quot;solid&quot;) + (corner-radius: 5) + (border-color: #fff) + (align: &quot;==&gt;&lt;==&quot;) |text&gt;[(link: &quot;ANALYZE ESSAY&quot;) + (replace: ?text) [(char-style: via (t8n-delay:pos*150)+(t8n:&#39;instant&#39;)) [.......... ] (live:2s)[(char-style: via (t8n-delay:pos*100)+(t8n:&#39;instant&#39;))(show:?fan)]|fan)[%64]]]
+	(border: &quot;solid&quot;) + (corner-radius: 5) + (border-color: #fff) + (align: &quot;==&gt;&lt;==&quot;) |text&gt;[(link: &quot;ANALYZE ESSAY&quot;) + (replace: ?text) [(char-style: via (t8n-delay:pos*150)+(t8n:&#39;instant&#39;)) [.......... ] (live:2s)[(char-style: via (t8n-delay:pos*100)+(t8n:&#39;instant&#39;))(show:?fan)]|fan)[%74]]]
+    
+    
 
 
 
 &lt;!--(char-style: via (t8n-delay:pos*100)+(t8n:&#39;instant&#39;))[.........]--&gt;
 
-(set: $Sophie to 64)
+(set: $Sophie to 74)
 
-(click-goto: ?page, &quot;Grading Hub&quot;)</tw-passagedata><tw-passagedata pid="4" name="Wyatt Green" tags="" position="675,100" size="100,100">Wyatt&#39;s Essay
-
-
-(live:2s)[(click-goto: ?page, &quot;Grading Hub&quot;)]
+(click-goto: ?page, &quot;Grading Hub&quot;)</tw-passagedata><tw-passagedata pid="9" name="Wyatt Green" tags="" position="675,100" size="100,100">Wyatt&#39;s Essay
 
 
-</tw-passagedata><tw-passagedata pid="5" name="Andrew Jones" tags="" position="675,200" size="100,100">Andrew&#39;s Essay
-
-(click-goto: ?page, &quot;Grading Hub&quot;)</tw-passagedata><tw-passagedata pid="6" name="Angela Jones" tags="" position="675,600" size="100,100">Angela&#39;s Essay
-
-(click-goto: ?page, &quot;Grading Hub&quot;)</tw-passagedata><tw-passagedata pid="7" name="Freddie Stanton" tags="" position="675,400" size="100,100">Freddie&#39;s Essay
-
-(click-goto: ?page, &quot;Grading Hub&quot;)</tw-passagedata><tw-passagedata pid="8" name="June Hawkins" tags="" position="675,300" size="100,100">June&#39;s Essay
-
-(click-goto: ?page, &quot;Grading Hub&quot;)</tw-passagedata><tw-passagedata pid="9" name="James Wallace" tags="" position="675,500" size="100,100">James&#39; Essay
-
-(click-goto: ?page, &quot;Grading Hub&quot;)</tw-passagedata></tw-storydata>
+(live:2s)[(click-goto: ?page, &quot;Grading Hub&quot;)]</tw-passagedata></tw-storydata>
 <script title="Twine engine code" data-main="harlowe">(function(){"use strict";
 var require,define;!function(){var e={},r={};require=function(i){var n=e[i];return n&&(r[i]=n[1].apply(void 0,n[0].map(require)),e[i]=void 0),r[i]},(define=function(r,i,n){if("function"==typeof r)return r();e[r]=[i,n]}).amd=!0}();/*!
  * https://github.com/paulmillr/es6-shim
